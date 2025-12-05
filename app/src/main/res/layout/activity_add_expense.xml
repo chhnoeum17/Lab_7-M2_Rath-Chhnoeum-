@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
@@ -33,7 +34,8 @@
                 android:hint="@string/amount"
                 android:inputType="numberDecimal"
                 android:textColor="#000000"
-                android:textColorHint="#88000000" />
+                android:textColorHint="#88000000"
+                tools:ignore="TouchTargetSizeCheck" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <!-- Currency Spinner: touch target >= 48dp -->
@@ -72,7 +74,8 @@
                 android:hint="@string/remark"
                 android:inputType="textCapSentences"
                 android:textColor="#000000"
-                android:textColorHint="#88000000" />
+                android:textColorHint="#88000000"
+                tools:ignore="TouchTargetSizeCheck" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <!-- Date -->
@@ -91,7 +94,8 @@
                 android:hint="@string/created_date"
                 android:inputType="none"
                 android:textColor="#000000"
-                android:textColorHint="#88000000" />
+                android:textColorHint="#88000000"
+                tools:ignore="TouchTargetSizeCheck" />
         </com.google.android.material.textfield.TextInputLayout>
 
         <!-- Add button -->

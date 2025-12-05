@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LabMAD2</string>
+    <string name="title">កម្មវិធីគ្រប់គ្រងចំណាយ</string>
+    <string name="last_expense">ចំណាយចុងក្រោយ</string>
+    <string name="add_new_expense">បន្ថែមចំណាយថ្មី</string>
+    <string name="view_detail_expense">មើលពត៌មានលំអិត</string>
+    <string name="amount">ចំនួនទឹកប្រាក់</string>
+    <string name="remark">កំណត់ចំណាំ</string>
+    <string name="created_date">កាលបរិច្ឆេទបង្កើត</string>
+    <string name="add_expense">បន្ថែមចំណាយ</string>
+    <string name="last_expense_message">ចំណាយចុងក្រោយ: %s</string>
+    <string name="no_expense_recorded">មិនមានការកត់ត្រាចំណាយ</string>
+    <string name="invalid_amount_error">ចំនួនទឹកប្រាក់មិនត្រឹមត្រូវ</string>
+    <string name="expense_not_found">រកមិនឃើញចំណាយ</string>
+    <string name="category_format">ប្រភេទ: %s</string>
+    <string name="date_format">កាលបរិច្ឆេទ: %s</string>
+    <string name="home">ទំព័រដើម</string>
+    <string name="add">បន្ថែម</string>
+    <string name="list">បញ្ជី</string>
+    <string name="settings">ការកំណត់</string>
+    <string name="expenses">ចំណាយ</string>
+    <string name="amount_error">សូមបញ្ចូលចំនួនទឹកប្រាក់</string>
+    <string name="currency_error">សូមជ្រើសរើសរូបិយប័ណ្ណ</string>
+    <string name="category_error">សូមជ្រើសរើសប្រភេទ</string>
+    <string name="date_error">សូមបញ្ចូលកាលបរិច្ឆេទ</string>
+</resources>

@@ -1,17 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="currencies">
-        <item>USD</item>
-        <item>KHR</item>
-        <item>THB</item>
-        <item>VND</item>
+    <string-array name="language_entries">
+        <item>English</item>
+        <item>Khmer</item>
     </string-array>
 
-    <string-array name="categories">
-        <item>Food</item>
-        <item>Transport</item>
-        <item>Shopping</item>
-        <item>Bills</item>
-        <item>Other</item>
+    <string-array name="language_values">
+        <item>en</item>
+        <item>km</item>
     </string-array>
 </resources>

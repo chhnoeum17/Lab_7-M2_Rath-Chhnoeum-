@@ -14,7 +14,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:layout_marginBottom="40dp"
-        android:text="Expenses list"
+        android:text="@string/expenses"
         android:textColor="@android:color/black"
         android:textSize="30sp"
         android:textStyle="bold" />

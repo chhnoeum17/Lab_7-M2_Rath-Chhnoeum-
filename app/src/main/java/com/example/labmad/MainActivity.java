@@ -1,11 +1,9 @@
 package com.example.labmad;
 
 import android.os.Bundle;
-import android.os.Parcelable;
 import android.widget.Toast;
 
 import androidx.annotation.Nullable;
-import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 
@@ -18,7 +16,7 @@ import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends BaseActivity {
 
     public static final String EXTRA_EXPENSE = "extra_expense";
     private List<Expense> allExpenses = new ArrayList<>();
@@ -52,19 +50,23 @@ public class MainActivity extends AppCompatActivity {
 
         bottomNav.setOnItemSelectedListener(item -> {
             int id = item.getItemId();
-            Fragment f;
+            Fragment f = null;
 
             if (id == R.id.nav_add) {
                 f = new AddExpenseFragment();
             } else if (id == R.id.nav_list) {
                 f = new ExpenseListFragment();
+            } else if (id == R.id.nav_settings) {
+                f = new SettingFragment();
             } else {
                 f = createHomeFragment(getLatestExpense());
             }
 
-            fm.beginTransaction()
-                    .replace(R.id.nav_host, f)
-                    .commit();
+            if (f != null) {
+                fm.beginTransaction()
+                        .replace(R.id.nav_host, f)
+                        .commit();
+            }
             return true;
         });
     }

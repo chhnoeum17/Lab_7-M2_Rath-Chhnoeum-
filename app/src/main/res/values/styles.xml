@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
+    <style name="App" />
+    <style name="Info" />
+    <style name="Form" />
+
     <!-- Main App CardView Style -->
-    <!-- Use MaterialComponents CardView style as parent -->
     <style name="App.CardView" parent="Widget.MaterialComponents.CardView">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
@@ -19,19 +22,15 @@
     </style>
 
     <!-- Main App Button Style -->
-    <!-- Use MaterialComponents Button as parent -->
-    <style name="App.Button" parent="Widget.MaterialComponents.Button">
+    <style name="App.Button" parent="Widget.Material3.Button">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">24dp</item>
-
-        <!-- For MaterialButton, better to use non-android namespace -->
         <item name="backgroundTint">@color/primary</item>
         <item name="android:textColor">@color/on_primary</item>
     </style>
 
     <!-- Title TextView for Info Screens -->
-    <!-- Use a TextAppearance as parent, not Widget.Material3.TextView -->
     <style name="Info.Title" parent="TextAppearance.Material3.TitleLarge">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
@@ -50,8 +49,7 @@
     </style>
 
     <!-- Main App TextInputLayout -->
-    <!-- Use MaterialComponents TextInputLayout style -->
-    <style name="App.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+    <style name="App.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">12dp</item>
@@ -59,8 +57,7 @@
     </style>
 
     <!-- Main App Spinner Style -->
-    <!-- Material doesn't have a Material3 Spinner style, use AppCompat -->
-    <style name="Form.Spinner" parent="Widget.AppCompat.Spinner">
+    <style name="Form.Spinner" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">12dp</item>
